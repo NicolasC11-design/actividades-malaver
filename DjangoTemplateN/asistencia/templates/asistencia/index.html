@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Asistencias</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif; 
+            background: #f4f6f9;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+
+        table {
+            width: 90%;
+            margin: auto;
+            border-collapse: collapse;
+            background: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,.1);
+        }
+
+        th {
+            background: #222;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background: #f0f0f0;
+        }
+
+        .si {
+            color: green;
+            font-weight: bold;
+        }
+
+        .no {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Listado de Asistencias</h1>
+
+<table>
+    <tr>
+        <th>Estudiante</th>
+        <th>Lección</th>
+        <th>Presente</th>
+        <th>Fecha</th>
+    </tr>
+
+    {% for a in asistencias %}
+    <tr>
+        <td>{{ a.estudiante }}</td>
+        <td>{{ a.leccion }}</td>
+
+        {% if a.presente %}
+            <td class="si">Sí</td>
+        {% else %}
+            <td class="no">No</td>
+        {% endif %}
+
+        <td>{{ a.fecha }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>

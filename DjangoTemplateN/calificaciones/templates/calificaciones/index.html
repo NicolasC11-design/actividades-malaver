@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calificaciones</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #111;
+        }
+
+        table {
+            width: 50%;
+            margin: auto;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 0 8px rgba(0,0,0,.15);
+        }
+
+        th {
+            background: #111;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+            font-size: 18px;
+        }
+
+        tr:hover {
+            background: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Listado de Calificaciones</h1>
+
+<table>
+    <tr>
+        <th>Puntaje</th>
+    </tr>
+
+    {% for c in calificaciones %}
+    <tr>
+        <td>{{ c.puntaje }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>

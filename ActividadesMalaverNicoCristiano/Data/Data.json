@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "gift": "Spotify Premium",
+        "tipo": "Suscripción",
+        "tiempo": "Un mes",
+        "precio": 150,
+        "imagen": "url"
+    }
+]
